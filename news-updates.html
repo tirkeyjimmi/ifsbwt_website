@@ -312,7 +312,35 @@
 
       <!-- List container -->
     <div class="rounded-2xl border border-emerald-700 overflow-hidden shadow-xl divide-y divide-emerald-700/60">
-            <div class="news-item">
+          
+   <!-- Row 1 — SBI Statement (NEW unique ID) -->
+      <div class="news-item">
+        <div class="news-row flex items-center gap-4 px-6 py-4 bg-emerald-800/50 cursor-pointer"
+             onclick="toggleExpand('msg-sbi-statementt', this)">
+          <span class="text-emerald-400 font-semibold text-sm w-6 shrink-0 text-right"></span>
+          <span class="news-title flex-1 text-sm font-medium leading-snug">
+            IFSBWT -SBI Statement of account as on November 30, 2026
+          </span>
+          <a href="301126 IFSBWT SBI.pdf"
+             target="_blank" rel="noopener noreferrer"
+             title="Open PDF" class="pdf-icon shrink-0 text-red-400 text-2xl ml-2"
+             onclick="event.stopPropagation()">
+            <i class="fas fa-file-pdf"></i>
+          </a>
+          <span class="expand-icon shrink-0 text-xl ml-2">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </div>
+        <div id="msg-sbi-statementt" class="msg-panel">
+          <p>
+           All new donors are requested to kindly share the details of their donations <strong>with Mr. Vikas (Mobile: 9650029582) to facilitate the prompt issuance of acknowledgement receipts.
+        </strong> Thank you for your continued support and generosity.
+          </p>
+        </div>
+      </div>
+      
+      
+      <div class="news-item">
         <div class="news-row flex items-center gap-4 px-6 py-4 bg-emerald-800/50 cursor-pointer"
              onclick="toggleExpand('co241o', this)">
           <span class="text-emerald-400 font-semibold text-sm w-6 shrink-0 text-right"></span>
