@@ -313,7 +313,27 @@
       <!-- List container -->
     <div class="rounded-2xl border border-emerald-700 overflow-hidden shadow-xl divide-y divide-emerald-700/60">
           
-   <!-- Row 1 — SBI Statement (NEW unique ID) -->
+
+           <div class="news-item">
+        <div class="news-row flex items-center gap-4 px-6 py-4 bg-emerald-800/50 cursor-pointer"
+             onclick="toggleExpand('msg-odishaa', this)">
+          <span class="text-emerald-400 font-semibold text-sm w-6 shrink-0 text-right"></span>
+          <span class="news-title flex-1 text-sm font-medium leading-snug">The Trust received a generous ₹10 lakh donation from the Hemendra Kothari Foundation.
+          </span>
+          <span class="expand-icon shrink-0 text-xl ml-2">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </div>
+        <div id="msg-odishaa" class="msg-panel">
+          <p>
+            The IFSBWT records its deep gratitude to Shri R. N. Mehrotra (RJ:1976) for his invaluable advocacy and wholehearted support in furthering the Trust’s objectives, which culminated in a generous ₹10 lakh donation from the Hemendra Kothari Foundation. The Trust sincerely appreciates his initiative, commitment and efforts in facilitating this significant contribution towards its welfare activities.
+             </p>
+
+        </div>
+      </div>
+
+      
+      <!-- Row 1 — SBI Statement (NEW unique ID) -->
       <div class="news-item">
         <div class="news-row flex items-center gap-4 px-6 py-4 bg-emerald-800/50 cursor-pointer"
              onclick="toggleExpand('msg-sbi-statementt', this)">
